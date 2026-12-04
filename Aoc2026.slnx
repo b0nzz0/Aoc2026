@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Aoc2026/Aoc2026.csproj" Id="9760b42b-1d4f-488f-a776-8767b4d6faaf" />
+  <Project Path="Day1/Day1.csproj" />
+  <Project Path="Utility/Utility.csproj" />
+</Solution>

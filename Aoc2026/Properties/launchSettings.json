@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Aoc2026": {
+      "commandName": "Project",
+      "commandLineArgs": "Day1 Test Part1"
+    }
+  }
+}
