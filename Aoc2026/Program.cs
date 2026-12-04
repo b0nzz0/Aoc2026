@@ -49,8 +49,8 @@ var dataPath = PathUtilities.GetDataPath(solutionDirectory, day, mode);
 
 var result = part switch
 {
-    PartEnum.Part1 => Part1Service.SolvePart1(dataPath),
-    PartEnum.Part2 => throw new NotImplementedException(),
+    PartEnum.Part1 => Part1Service.Solve(dataPath),
+    PartEnum.Part2 => Part2Service.Solve(dataPath),
 
     _ => throw new UnreachableException(
         $"Unexpected part value: {part}.")

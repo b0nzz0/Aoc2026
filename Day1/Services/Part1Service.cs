@@ -9,7 +9,7 @@ namespace Day1.Services
         /// </summary>
         /// <param name="path"></param>
         /// <returns></returns>
-        public static int SolvePart1(string path)
+        public static int Solve(string path)
         {
             var input = CsvReader.ReadCsvInput(path);
 
