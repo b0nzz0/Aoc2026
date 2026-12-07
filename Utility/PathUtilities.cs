@@ -31,7 +31,7 @@ namespace Utility
                 "or any of its parent directories.");
         }
 
-        public static string GetDataPath(string solutionDirectory, DayEnum day, ModeEnum mode)
+        public static string GetDataPath(string solutionDirectory, DayEnum day, ModeEnum mode, FileExtensionEnum extension)
         {
             ArgumentException.ThrowIfNullOrWhiteSpace(solutionDirectory);
 
@@ -39,7 +39,7 @@ namespace Utility
                 solutionDirectory,
                 day.ToString(),
                 "Data",
-                $"{mode}Data.csv");
+                $"{mode}Data.{extension}");
         }
     }
 }

@@ -1,6 +1,6 @@
 ﻿namespace Utility
 {
-    public class CsvReader
+    public class Reader
     {
         /// <summary>
         /// Reads a CSV input file and tries to parse it to a list of ints
@@ -28,6 +28,24 @@
                 }
 
                 result.Add(value);
+            }
+
+            return result;
+        }
+
+        public static string ReadTextInput(string path)
+        {
+            ArgumentException.ThrowIfNullOrWhiteSpace(path);
+
+            string result = string.Empty;
+
+            using var reader = new StreamReader(path);
+
+            while (!reader.EndOfStream)
+            {
+                var text = reader.ReadLine();
+
+                result += text;
             }
 
             return result;

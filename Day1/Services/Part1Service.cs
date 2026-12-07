@@ -11,7 +11,7 @@ namespace Day1.Services
         /// <returns></returns>
         public static int Solve(string path)
         {
-            var input = CsvReader.ReadCsvInput(path);
+            var input = Reader.ReadCsvInput(path);
 
             var sortedInput = input
                 .GroupBy(i => i)
