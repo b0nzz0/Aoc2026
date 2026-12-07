@@ -71,7 +71,7 @@ var result = day switch
     DayEnum.Day2 => part switch
     {
         PartEnum.Part1 => Day2.Services.Part1Service.Solve(dataPath),
-        PartEnum.Part2 => throw new NotImplementedException(),
+        PartEnum.Part2 => Day2.Services.Part2Service.Solve(dataPath),
 
         _ => throw new UnreachableException(
             $"Unexpected part value: {part}.")
